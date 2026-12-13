@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "9f5505b8ff8cfbe5",
+    "type": "split",
+    "children": [
+      {
+        "id": "01d272956e319646",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70817554126a72a3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "properties_network.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "properties_network"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "21e49f10bc277231",
+    "type": "split",
+    "children": [
+      {
+        "id": "12f17d54d86539e5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e3dc81a19469c60",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "f91fc205e4ab9773",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "62077b36cd955051",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 445.5
+  },
+  "right": {
+    "id": "8d92400f3ae2cc49",
+    "type": "split",
+    "children": [
+      {
+        "id": "dac05b69541e23c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e8d1e8b7334a3a93",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "properties_explorer_crossed 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "3cf9d8dc6419627e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "properties_explorer_crossed 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "2e5b6467a3de91a0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "d370497f4eaaf22d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "f20d4475e8bba847",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "properties_explorer_crossed 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "70817554126a72a3",
+  "lastOpenFiles": [
+    "home.md",
+    "properties_network.md",
+    "fulltest.base",
+    "test.base",
+    "full.base",
+    "properties_explorer_crossed_coloration_base (2).md",
+    "properties_explorer_crossed.md",
+    "testa.base",
+    "src/pokemons/Abra.md",
+    "src/pokemons/Abomasnow.md",
+    "Sans titre.base",
+    "legendaire.base",
+    "properties_explorer_crossed_coloration_base_fixed (2).md",
+    "src/pokemons/Aipom.md",
+    "src/pokemons/Slowpoke.md",
+    "src/pokemons/Type_ Null.md",
+    "src/pokemons/Accelgor.md",
+    "src/pokemon/Aron.md",
+    "src/pokemon/Lickilicky.md",
+    "src/pokemons/Helioptile.md",
+    "src/pokemons/Applin.md",
+    "src/pokemons/Kirlia.md",
+    "src/pokemons/Dragapult.md",
+    "src/pokemons/Hawlucha.md",
+    "src/pokemons/Slowking.md",
+    "src/pokemons/Cottonee.md",
+    "src/pokemons/Skiploom.md",
+    "src/pokemons/Drakloak.md",
+    "src/pokemons/Stunfisk.md",
+    "src/pokemons/Noivern.md",
+    "src/pokemons/Whimsicott.md",
+    "src/pokemons"
+  ]
+}
